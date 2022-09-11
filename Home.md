@@ -1,1 +1,1 @@
-# Will's Text Journal
+# Will's Tech Journal
