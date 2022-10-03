@@ -1,5 +1,5 @@
 # Will's Tech Journal
-## [[Lab Overviews]]
+[[Lab Overviews]]
 ## Reading Journals
 
 ***
