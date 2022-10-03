@@ -1,7 +1,7 @@
 # Will's Tech Journal
 ## Course Journal
-* [[SYS-140]]
-
+* [[Lab Overviews]]
+* [[Reading Journals]]
 
 ***
 
