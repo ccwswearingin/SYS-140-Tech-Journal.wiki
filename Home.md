@@ -5,4 +5,4 @@
 [[Week 02 - Processors]]\
 [[Week 03 - Memory]]\
 [[Week 04 - Storage Devices]]\
-[[Week 05 - Computer Design and Troubleshooting]]\
+[[Week 05 - Computer Design and Troubleshooting]]
